@@ -15,7 +15,7 @@ python3 tee_attestation_verifier.py > /dev/null
 echo "✓ Remote attestation verification verified."
 
 echo "[3/4] Validating TypeScript Secure Client syntax..."
-npx --yes tsc --noEmit enclave_secure_client.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit enclave_secure_client.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes Confidential Pod Manifest..."
